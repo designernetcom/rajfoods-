@@ -1280,8 +1280,8 @@ ul.offcanvas-icon:hover li span:nth-child(2) {
   position: relative;
 }
 .rs-slider .single-slide .content-part .tags-part .title-part h2 {
-  font-size: 48px;
-  line-height: 48px;
+font-size: 59px;
+    line-height: 75px;
   color: #ffffff;
   font-weight: 700;
   margin-bottom: 10px;
