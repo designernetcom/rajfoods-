@@ -1276,12 +1276,12 @@ ul.offcanvas-icon:hover li span:nth-child(2) {
   background-position: center top;
 }
 .rs-slider .single-slide .content-part {
-  padding: 285px 0 235px;
+  padding: 190px 0 235px;
   position: relative;
 }
 .rs-slider .single-slide .content-part .tags-part .title-part h2 {
-font-size: 59px;
-    line-height: 75px;
+  font-size: 48px;
+  line-height: 48px;
   color: #ffffff;
   font-weight: 700;
   margin-bottom: 10px;
